@@ -2,7 +2,7 @@
 %global gh_user hadolint
 
 Name:          hadolint
-Version:       2.16.1
+Version:       2.17.0
 Release:       1%{?dist}
 Summary:       A smarter Dockerfile linter
 License:       GPL 3.0
@@ -25,6 +25,9 @@ install -Dm0755 %{SOURCE0} %{buildroot}%{_bindir}/%{name}
 %{_bindir}/%{name}
 
 %changelog
+* Sat Dec 19 2026 Jamie Curnow <jc@jc21.com> 2.17.0-1
+- https://github.com/hadolint/hadolint/releases/tag/v2.17.0
+
 * Tue Dec 8 2026 Jamie Curnow <jc@jc21.com> 2.16.1-1
 - https://github.com/hadolint/hadolint/releases/tag/v2.16.1
 
